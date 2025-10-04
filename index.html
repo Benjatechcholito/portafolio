@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Limhi - Tu Solución Digital</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- CSS personalizado -->
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">
+                <i class="fas fa-rocket me-2"></i>Limhi
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Servicios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#portfolio">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección Hero -->
+    <section id="home" class="hero-section d-flex align-items-center min-vh-100">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="hero-content">
+                        <h1 class="display-4 fw-bold mb-4 text-white">
+                            Transformamos Ideas en 
+                            <span class="text-gradient">Realidad Digital</span>
+                        </h1>
+                        <p class="lead mb-4 text-light">
+                            Creamos soluciones digitales innovadoras que impulsan el crecimiento de tu negocio. 
+                            Diseño web, desarrollo y marketing digital de vanguardia.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#contact" class="btn btn-primary btn-lg me-3">
+                                <i class="fas fa-rocket me-2"></i>Comenzar Proyecto
+                            </a>
+                            <a href="#about" class="btn btn-outline-light btn-lg">
+                                <i class="fas fa-play me-2"></i>Conocer Más
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image text-center">
+                        <div class="floating-element">
+                            <i class="fas fa-laptop-code fa-10x text-white opacity-75"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <a href="#about" class="scroll-down">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Sección Sobre Nosotros -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center mb-5">
+                    <h2 class="display-5 fw-bold mb-3">¿Quiénes Somos?</h2>
+                    <p class="lead text-muted">
+                        Somos un equipo apasionado de profesionales digitales comprometidos con la excelencia y la innovación.
+                    </p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="feature-card text-center p-4">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-lightbulb fa-3x text-primary"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Innovación</h4>
+                        <p class="text-muted">
+                            Utilizamos las últimas tecnologías y tendencias para crear soluciones únicas y efectivas.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="feature-card text-center p-4">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-users fa-3x text-primary"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Experiencia</h4>
+                        <p class="text-muted">
+                            Más de 5 años creando experiencias digitales memorables para empresas de todos los tamaños.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="feature-card text-center p-4">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-trophy fa-3x text-primary"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Resultados</h4>
+                        <p class="text-muted">
+                            Nos enfocamos en entregar resultados medibles que impacten positivamente en tu negocio.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Servicios -->
+    <section id="services" class="py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center mb-5">
+                    <h2 class="display-5 fw-bold mb-3">Nuestros Servicios</h2>
+                    <p class="lead text-muted">
+                        Ofrecemos una gama completa de servicios digitales para impulsar tu presencia online.
+                    </p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card h-100 p-4 bg-white rounded shadow-sm">
+                        <div class="service-icon mb-3">
+                            <i class="fas fa-code fa-2x text-primary"></i>
+                        </div>
+                        <h5 class="fw-bold mb-3">Desarrollo Web</h5>
+                        <p class="text-muted mb-3">
+                            Sitios web modernos, rápidos y responsivos utilizando las mejores prácticas de desarrollo.
+                        </p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success me-2"></i>HTML5 & CSS3</li>
+                            <li><i class="fas fa-check text-success me-2"></i>JavaScript & React</li>
+                            <li><i class="fas fa-check text-success me-2"></i>PHP & Node.js</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card h-100 p-4 bg-white rounded shadow-sm">
+                        <div class="service-icon mb-3">
+                            <i class="fas fa-palette fa-2x text-primary"></i>
+                        </div>
+                        <h5 class="fw-bold mb-3">Diseño UI/UX</h5>
+                        <p class="text-muted mb-3">
+                            Diseños atractivos y funcionales que mejoran la experiencia del usuario.
+                        </p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success me-2"></i>Diseño Responsivo</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Prototipado</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Testing UX</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card h-100 p-4 bg-white rounded shadow-sm">
+                        <div class="service-icon mb-3">
+                            <i class="fas fa-chart-line fa-2x text-primary"></i>
+                        </div>
+                        <h5 class="fw-bold mb-3">Marketing Digital</h5>
+                        <p class="text-muted mb-3">
+                            Estrategias efectivas para aumentar tu visibilidad y generar más ventas online.
+                        </p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success me-2"></i>SEO & SEM</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Redes Sociales</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Email Marketing</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card h-100 p-4 bg-white rounded shadow-sm">
+                        <div class="service-icon mb-3">
+                            <i class="fas fa-shopping-cart fa-2x text-primary"></i>
+                        </div>
+                        <h5 class="fw-bold mb-3">E-commerce</h5>
+                        <p class="text-muted mb-3">
+                            Tiendas online completas con sistemas de pago seguros y gestión de inventario.
+                        </p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success me-2"></i>WooCommerce</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Shopify</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Personalización</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card h-100 p-4 bg-white rounded shadow-sm">
+                        <div class="service-icon mb-3">
+                            <i class="fas fa-mobile-alt fa-2x text-primary"></i>
+                        </div>
+                        <h5 class="fw-bold mb-3">Apps Móviles</h5>
+                        <p class="text-muted mb-3">
+                            Aplicaciones móviles nativas e híbridas para iOS y Android.
+                        </p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success me-2"></i>React Native</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Flutter</li>
+                            <li><i class="fas fa-check text-success me-2"></i>PWA</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card h-100 p-4 bg-white rounded shadow-sm">
+                        <div class="service-icon mb-3">
+                            <i class="fas fa-headset fa-2x text-primary"></i>
+                        </div>
+                        <h5 class="fw-bold mb-3">Soporte & Mantenimiento</h5>
+                        <p class="text-muted mb-3">
+                            Mantenimiento continuo y soporte técnico para garantizar el funcionamiento óptimo.
+                        </p>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success me-2"></i>Actualizaciones</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Backups</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Monitoreo 24/7</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Portfolio -->
+    <section id="portfolio" class="py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center mb-5">
+                    <h2 class="display-5 fw-bold mb-3">Nuestro Portfolio</h2>
+                    <p class="lead text-muted">
+                        Algunos de los proyectos que hemos realizado con éxito para nuestros clientes.
+                    </p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="portfolio-item">
+                        <div class="portfolio-image bg-primary rounded" style="height: 200px; position: relative;">
+                            <div class="d-flex align-items-center justify-content-center h-100">
+                                <i class="fas fa-store fa-4x text-white"></i>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-content text-center text-white">
+                                    <h5>E-commerce Fashion</h5>
+                                    <p>Tienda online de moda</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="portfolio-item">
+                        <div class="portfolio-image bg-success rounded" style="height: 200px; position: relative;">
+                            <div class="d-flex align-items-center justify-content-center h-100">
+                                <i class="fas fa-utensils fa-4x text-white"></i>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-content text-center text-white">
+                                    <h5>Restaurante Digital</h5>
+                                    <p>Web con reservas online</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="portfolio-item">
+                        <div class="portfolio-image bg-info rounded" style="height: 200px; position: relative;">
+                            <div class="d-flex align-items-center justify-content-center h-100">
+                                <i class="fas fa-briefcase fa-4x text-white"></i>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-content text-center text-white">
+                                    <h5>Consultoría Empresarial</h5>
+                                    <p>Portal corporativo</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contact" class="py-5 bg-dark text-white">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center mb-5">
+                    <h2 class="display-5 fw-bold mb-3">¿Listo para Empezar?</h2>
+                    <p class="lead">
+                        Conversemos sobre tu proyecto y cómo podemos ayudarte a alcanzar tus objetivos digitales.
+                    </p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <form class="contact-form">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="name" class="form-label">Nombre Completo</label>
+                                <input type="text" class="form-control" id="name" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" class="form-control" id="email" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="phone" class="form-label">Teléfono</label>
+                                <input type="tel" class="form-control" id="phone">
+                            </div>
+                            <div class="col-md-6">
+                                <label for="service" class="form-label">Servicio de Interés</label>
+                                <select class="form-select" id="service">
+                                    <option value="">Seleccionar servicio</option>
+                                    <option value="web">Desarrollo Web</option>
+                                    <option value="design">Diseño UI/UX</option>
+                                    <option value="marketing">Marketing Digital</option>
+                                    <option value="ecommerce">E-commerce</option>
+                                    <option value="app">App Móvil</option>
+                                    <option value="support">Soporte</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label for="message" class="form-label">Mensaje</label>
+                                <textarea class="form-control" id="message" rows="4" placeholder="Cuéntanos sobre tu proyecto..."></textarea>
+                            </div>
+                            <div class="col-12 text-center">
+                                <button type="submit" class="btn btn-primary btn-lg">
+                                    <i class="fas fa-paper-plane me-2"></i>Enviar Mensaje
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div class="row mt-5 pt-5 border-top border-secondary">
+                <div class="col-lg-4 text-center mb-4">
+                    <div class="contact-info">
+                        <i class="fas fa-map-marker-alt fa-2x text-primary mb-3"></i>
+                        <h5>Ubicación</h5>
+                        <p class="text-light">Ciudad, País<br>Código Postal</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 text-center mb-4">
+                    <div class="contact-info">
+                        <i class="fas fa-phone fa-2x text-primary mb-3"></i>
+                        <h5>Teléfono</h5>
+                        <p class="text-light">+1 (555) 123-4567<br>Lun - Vie: 9AM - 6PM</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 text-center mb-4">
+                    <div class="contact-info">
+                        <i class="fas fa-envelope fa-2x text-primary mb-3"></i>
+                        <h5>Email</h5>
+                        <p class="text-light">info@limhi.com<br>contacto@limhi.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-4 bg-black text-white text-center">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-md-start">
+                    <p class="mb-0">&copy; 2024 Limhi. Todos los derechos reservados.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- JavaScript personalizado -->
+    <script src="script.js"></script>
+</body>
+</html>
